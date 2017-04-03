@@ -8,7 +8,7 @@ Refer to Documentation for up-to-date instructions
 Please refer to [Export Process](https://github.com/Microsoft/emat/wiki/Export-Process) Wiki Page for details about Export Process.
 Please refer to [Calculation Process](https://github.com/Microsoft/emat/wiki/Calculation-Process) Wiki Page for details about Calculation Process.
 
-See how to build a good blacklist.csv file at the  Blacklist File Wiki Page
+See how to build a good blacklist.csv file at the  [Blacklist File](https://github.com/Microsoft/emat/wiki/Blacklist-File) Wiki Page
 
 
  If you were redirected from http://emat.cloudapp.net, please update your favorites because EMAT 2.0 service will be closed soon. Instead you can use this new tool.
