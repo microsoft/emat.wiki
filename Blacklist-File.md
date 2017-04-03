@@ -6,10 +6,7 @@ Entry included in this file will be filtered out from the Groups Calculation. Th
 
 The file will looks like (csv fomat to be placed in the ExportData folder):
 
-Identity
-
-Blacklist
-
-blacklist@contoso.com
-
-contoso\blacklist
+    Identity
+    Blacklist
+    blacklist@contoso.com
+    contoso\blacklist
