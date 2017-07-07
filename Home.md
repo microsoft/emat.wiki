@@ -12,3 +12,14 @@ See how to build a good blacklist.csv file at the  [Blacklist File](https://gith
 
 
  If you were redirected from http://emat.cloudapp.net, please update your favorites because EMAT 2.0 service will be closed soon. Instead you can use this new tool.
+
+
+System Requirements:
+   ◾A Microsoft supported OS version, client or server
+   ◾PowerShell 5.0
+   ◾.NET Framework 4.6.1
+   ◾2 CPUs (at least)
+   ◾4 GB RAM (at least)
+   ◾Using a production VM, consider that all CPUs and RAM may be consumed
+
+
