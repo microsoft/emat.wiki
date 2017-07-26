@@ -7,6 +7,7 @@ Refer to Documentation for up-to-date instructions
 
 Please refer to [Export Process](https://github.com/Microsoft/emat/wiki/Export-Process) Wiki Page for details about Export Process.
 Please refer to [Calculation Process](https://github.com/Microsoft/emat/wiki/Calculation-Process) Wiki Page for details about Calculation Process.
+Please refer to [Output.csv](https://github.com/Microsoft/emat/wiki/Output.csv) Wiki Page for details about Output file.
 
 See how to build a good blacklist.csv file at the  [Blacklist File](https://github.com/Microsoft/emat/wiki/Blacklist-File) Wiki Page
 
