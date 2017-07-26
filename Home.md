@@ -18,10 +18,15 @@ See how to build a good blacklist.csv file at the  [Blacklist File](https://gith
 
 System Requirements:
    ◾A Microsoft supported OS version, client or server
-   ◾PowerShell 5.0
+
+   ◾PowerShell 4.0
+
    ◾.NET Framework 4.6.1
+
    ◾2 CPUs (at least)
+
    ◾4 GB RAM (at least)
+
    ◾Using a production VM, consider that all CPUs and RAM may be consumed
 
 
