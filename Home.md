@@ -30,3 +30,7 @@ System Requirements:
    ◾Using a production VM, consider that all CPUs and RAM may be consumed
 
 
+
+
+Nested groups is not fully supported.
+
