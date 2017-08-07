@@ -10,3 +10,6 @@ The file will looks like (csv fomat to be placed in the ExportData folder):
     Blacklist
     blacklist@contoso.com
     contoso\blacklist
+
+
+As reported in bug #5, Blacklist file is case-sensitive, please compile it including all possible way of representing a mailbox/samaccountname/email address. This issue will be fixed in the next tool release.
