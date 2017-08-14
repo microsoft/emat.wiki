@@ -1,6 +1,6 @@
 **Exchange Migration Assessment Tool**
 
-Exchange Migration Assessment Tool helps to create migration groups based on relationship between mailboxes (Mailbox, AD and Folder Permissions). Export your data using the Powershell Scripts and use the tool to calculate groups.
+Exchange Migration Assessment Tool helps to create migration groups based on relationship between mailboxes (Mailbox, AD, SendOnBehalf and Folder Permissions). Export your data using the Powershell Scripts and use the tool to calculate groups.
 
 Refer to Documentation for up-to-date instructions
 
